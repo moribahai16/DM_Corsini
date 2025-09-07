@@ -1,0 +1,83 @@
+11 11
+# mots
+bise couter denaturer eminent erotisme eteint itou limousin lucidite
+meconnue milite pelucheux piocheuse presto rallonge rasade regard
+ruelle rumeur taxi
+# grille
+epnisuomila dretilimbur aeelntaxicp ssltuenrsii atliucniedo
+roeotohieic eeunnocemth gsrumeuruee aerotismexu rerutanedos
+dirrallonge
+# solution
+arrosoir
+# ****
+15 15
+# mots
+magie chaumiere cendrillon pomme cle biche chaperon
+bobinette belle ane galette ogre houppe cailloux grimm
+perrault bagues robe maratre cochon panier prince
+miroir shrek faim fin chevreaux chateau sept fee
+andersen botte poucet sorciere blancheneige
+vair foret carosse loup ours bete lit baguette bol
+# grille
+magieereimuahcb alcendrilloneel rpommeelcsudtia
+apuitbichefetxn tatrfmchaperonc rnbobinettesbth
+eirikanveabelle seareflraeenaen trevrileulletre
+capshpgaletteei ogreshouppeocig caillouxeumfuce
+hinmmirgglobore oacperraultlpos nseugabecrobest
+# solution
+la petite fille aux allumettes
+# ****
+4 4
+# mots
+ceci cela eau pal rage
+# grille
+ceci egup lape arur
+# solution
+peur
+# ****
+4 5
+# mots
+ceci cela eau pal rageur
+# grille
+ceci egup lape arur piges
+# ****
+16 16
+# mots
+alpage chalet piste alpes degel randonnee alpinisme escalade raquettes
+altitude everest remontee andes foret rocheuses aplomb himalaya sierra
+armor glacier sommet ascension massif telepherique balisage montagne
+tertre camping neige tourisme canyoning oisans transat cascade panorama
+trekking
+# grille
+lspisteedalacsee eoaexmeeamaronap gmpugogetransats emlqlnanettoeree
+deoiatpnmeaitcrd atmrcaloslmstatn cabeigadiaanemra slahenrnrhseupeh
+aplpremaucscqiki ciieororodisankm anslforetifargia riaecanyoningnnl
+rsgtedutitlaeaga emeirremonteeiey ieseplaeverestga snasiorocheusese
+# solution
+extraordinaire
+# ****
+10 10
+# mots
+arbre eolienne bio especes carbone nature climat ogm dechets
+petrole diversite pollution durable respect ecolo vert energie
+# grille
+nrdtolocee coeucerbra etisrevide oagtpapoyn lmreuebsco
+iiehrlcleb elncvuleer nceeemtosa nlodrngapc elortepons
+# solution
+recyclons
+# ****
+15 15
+# mots
+alger kaboul rabat amman katmandou riyad athenes lille rome bagdad lima
+sanaa bale lisbonne seoul bamako lome singapour berlin bogota brasilia
+canberra caracas dakar damas dublin erevan londres madrid manille
+monaco moscou panama paris pekin prague sofia teheran tirana tripoli
+tunis varsovie vienne ville vilnius
+# grille
+umlsviennellila ooveibalidtunis dnanlrdvaulopsa naleeaoaibeeebm
+acghvslqylksuoa moetripolininnd ttrasllinnridna asvnuinledliuem
+kidocanberraosm srbkmoagedbecoa dakargvbauorsfn kpnmdtemjpgaoie
+aamanaritaoamam pidbasemorturio sacaracrabatrpl
+# solution
+la ville qui ne dort jamais
+# ****
